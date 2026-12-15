@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up V
+        uses: vlang/setup-v@v1.7
+
+      - name: Print V version
+        run: v version
+
+      - name: Check formatting
+        run: v fmt -verify .
+
+      - name: Run v vet
+        run: v vet .
+
+      - name: Run unit tests
+        run: v test .

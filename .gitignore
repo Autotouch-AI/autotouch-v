@@ -1,0 +1,8 @@
+*.so
+*.dylib
+*.dll
+*.exe
+*.o
+*.a
+.vmodules/
+autotouch
