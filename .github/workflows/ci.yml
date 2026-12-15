@@ -20,11 +20,11 @@ jobs:
       - name: Print V version
         run: v version
 
-      - name: Check formatting
-        run: v fmt -verify .
+      - name: Run unit tests
+        run: v test .
 
       - name: Run v vet
         run: v vet .
 
-      - name: Run unit tests
-        run: v test .
+      - name: Check formatting
+        run: v fmt -verify . || (v fmt -diff . && exit 1)

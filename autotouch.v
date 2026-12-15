@@ -72,8 +72,8 @@ pub:
 // Client is the Autotouch REST API client.
 pub struct Client {
 pub:
-	api_key  string
-	base_url string
+	api_key   string
+	base_url  string
 	transport ?TransportFn
 }
 
@@ -205,7 +205,8 @@ pub fn (c &Client) add_lead_contact_channels(lead_id string, emails []string, ph
 		}
 		body['phones'] = json2.Any(list)
 	}
-	return c.request(.post, '/leads/${urllib.path_escape(id)}/contact-channels', json2.Any(body).json_str())
+	path := '/leads/${urllib.path_escape(id)}/contact-channels'
+	return c.request(.post, path, json2.Any(body).json_str())
 }
 
 // query_leads searches, filters, and paginates leads (POST /leads/query).
