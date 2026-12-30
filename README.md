@@ -5,7 +5,7 @@
 
 Official zero-dependency V client SDK for the [Autotouch AI](https://www.autotouch.ai) REST API.
 
-[Autotouch](https://www.autotouch.ai) is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified emails and mobile numbers, build sequences, and queue parallel-dialer calls — while reps approve every message before it goes out.
+[Autotouch](https://www.autotouch.ai) is the outbound harness that puts account research, buying signals, verified emails and mobile numbers, multichannel sequences, a parallel dialer (up to 6 lines at once), and a unified inbox in one workspace—so both AI agents and reps work from the full context, whether you automate outreach or keep rep approval in the loop.
 
 - **Zero external dependencies** — built purely on V's standard library (`net.http`, `net.urllib`, `x.json2`, `os`).
 - **Full REST API coverage** — auth checks, leads CRUD, scalar-only update guard, contact channel merging, company CRUD, search/filter queries, and canonical bulk deletes.
